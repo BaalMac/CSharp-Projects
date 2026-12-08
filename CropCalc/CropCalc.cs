@@ -73,7 +73,20 @@ public class CropCalc
             if (seeds.TryGetValue(input, out var crop))
             {
                 Console.WriteLine($"Found {input}? How much did you buy?");
-                int quantity = int.Parse(Console.ReadLine()!);
+                //int quantity = int.Parse(Console.ReadLine()!); //! ignores NULL
+
+                /*
+                This if-statment needs some context because this bish heavy. blame claude
+                1.)what its doing first is Console.readline() to grab user input.
+                2.)int.TryParse tries to turn the user input into a whole number and output it as the int Quantity
+                    - TryParse checks if turning the Console.ReadLine() into an int was sucessfull.
+                    - if user input is a string like "five", int.TryParse would fail and set the quantity to 0 rather than leaving it empty
+                */
+                if (!int.TryParse(Console.ReadLine(), out int quantity) || quantity < 1)
+                {
+                    Console.WriteLine("Enter a whole number, 1 or more.");
+                    continue;
+                }
                 Console.WriteLine($"You bought {quantity} worth of {input} costing {quantity * crop.BuyInPrice}g!");
                 Console.WriteLine($"in {crop.DaystoHarvest} Days, you will yield {quantity * crop.HarvestPrice}g!");
             }
