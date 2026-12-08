@@ -1,41 +1,51 @@
 using System;
 using System.Collections.Generic;
 
+// public record is equivalent to Python's classes
 public record SeedInfo(int BuyInPrice, int DaystoHarvest, int HarvestPrice);
 
 public class CropCalc
 {
     public static void Main()
     {
-        var seeds = new Dictionary<string, SeedInfo>(StringComparer.OrdinalIgnoreCase)
+        //Makes the class for Stardew valley crops + adding ignore case sensitive
+        var seeds = new Dictionary<string, SeedInfo>(StringComparer.OrdinalIgnoreCase) 
         {
             {"Parsnip", new SeedInfo(20, 4, 35)},
             {"Carrot", new SeedInfo(15, 3, 35)},
             {"Beet", new SeedInfo(10, 6, 100)}
         }; 
 
+        //makes an empty list called crops
         List<string> crops = [];
 
+        //This foreach method adds the name of the Crops availabe in the Seeds[list] and lists them for the user.
         foreach(var info in seeds)
         {
             crops.Add(info.Key);
         }
         Console.Write("Printing List: ");
-        Console.Write(string.Join(", ", crops));
+        Console.Write(string.Join(", ", crops)); // prints the crops[list] seperated by ", "
 
         Console.Write("\nCrop Math for Stardew\n");
 
+        // initializes a while loop that continues to loop unless the user breaks it with the quit command
         while (true)
         {
             Console.Write("Enter Crop name and how many in quantity (or 'quit' to exit): \n");
+            /*
+            The "?" prevents crashes when given a null variable, they are both doing two different things/
+            string? allows the input to be null
+            .ReadLine()?.Trim() protects Trim if theres a null. It will only call .Trim() if the result isn't null 
+            */
             string? input = Console.ReadLine()?.Trim();
 
-            if (string.IsNullOrEmpty(input))
+            if (string.IsNullOrEmpty(input)) //checks if input is NULL or empty ""
             {
                 continue;
             } 
 
-            if (input.Equals("quit", StringComparison.OrdinalIgnoreCase))
+            if (input.Equals("quit", StringComparison.OrdinalIgnoreCase)) // checks if the input is "quit" and it will break the loop
             {
                 Console.WriteLine("Exiting...");
                 break;
