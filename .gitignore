@@ -16,3 +16,7 @@ __pycache__/
 *.log
 .vscode/
 .idea/
+
+# C# build outputs
+bin/
+obj/
