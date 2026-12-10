@@ -4,7 +4,7 @@ public class Crop
     public int DaysToHarvest { get; }
     public int DaysGrown { get; private set; }
 
-    public int PlantDate;
+    public int PlantDate { get; };
 
     /* public static makes it so that this bool can be read from ALL objects in this class. Answer is to delete it. And claude recommends to compute the functioni directly.
 
