@@ -1,0 +1,15 @@
+E:\Programming Projects\[C#] Junkyard\MiniFarm\obj\Debug\net10.0\MiniFarm.GeneratedMSBuildEditorConfig.editorconfig
+E:\Programming Projects\[C#] Junkyard\MiniFarm\obj\Debug\net10.0\MiniFarm.AssemblyInfoInputs.cache
+E:\Programming Projects\[C#] Junkyard\MiniFarm\obj\Debug\net10.0\MiniFarm.AssemblyInfo.cs
+E:\Programming Projects\[C#] Junkyard\MiniFarm\obj\Debug\net10.0\MiniFarm.csproj.CoreCompileInputs.cache
+E:\Programming Projects\[C#] Junkyard\MiniFarm\obj\Debug\net10.0\MiniFarm.sourcelink.json
+E:\Programming Projects\[C#] Junkyard\MiniFarm\bin\Debug\net10.0\MiniFarm.exe
+E:\Programming Projects\[C#] Junkyard\MiniFarm\bin\Debug\net10.0\MiniFarm.deps.json
+E:\Programming Projects\[C#] Junkyard\MiniFarm\bin\Debug\net10.0\MiniFarm.runtimeconfig.json
+E:\Programming Projects\[C#] Junkyard\MiniFarm\bin\Debug\net10.0\MiniFarm.dll
+E:\Programming Projects\[C#] Junkyard\MiniFarm\bin\Debug\net10.0\MiniFarm.pdb
+E:\Programming Projects\[C#] Junkyard\MiniFarm\obj\Debug\net10.0\MiniFarm.dll
+E:\Programming Projects\[C#] Junkyard\MiniFarm\obj\Debug\net10.0\refint\MiniFarm.dll
+E:\Programming Projects\[C#] Junkyard\MiniFarm\obj\Debug\net10.0\MiniFarm.pdb
+E:\Programming Projects\[C#] Junkyard\MiniFarm\obj\Debug\net10.0\MiniFarm.genruntimeconfig.cache
+E:\Programming Projects\[C#] Junkyard\MiniFarm\obj\Debug\net10.0\ref\MiniFarm.dll
