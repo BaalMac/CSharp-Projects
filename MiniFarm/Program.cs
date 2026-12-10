@@ -1,19 +1,19 @@
-﻿using System.Security.Cryptography.X509Certificates;
-
-public class Program
+﻿public class Program
 {
     public static void Main()
     {
         var parsnip = new Crop("Parsnip", 3, 4);
-        int DaysLength = 16;
-        var player1 = new Player(12);
+        int DaysLength = 10;
+        var player1 = new Player(7);
 
         for (int present = 0; present <= DaysLength; present++)
         {
-            
             if (present >= parsnip.PlantDate && !parsnip.Harvested) 
             {
                 parsnip.Grow();
+                /*
+                Claude Flags this as too much if statments and keeps repeating.
+                
                 if (parsnip.IsReady())
                 {
                     if(player1.PlayerHarvest())
@@ -36,20 +36,39 @@ public class Program
                     Console.WriteLine($"Day {present}: {parsnip.Name} status [{parsnip.DaysGrown}/{parsnip.DaysToHarvest}] NOT READY!");
                     
                 }
+                */
+
+                //What Claude recommends.
+                // these bool variables makes each branch readable as a sentence.
+                bool ready = parsnip.IsReady;
+                bool harvestAttempt = player1.PlayerHarvest();
+
+                if (harvestAttempt && ready)
+                {
+                    Console.WriteLine($"Day {present}: {parsnip.Name} status HARVESTED!");
+                    parsnip.Harvest();
+                }
+                else if (harvestAttempt && !ready)
+                {
+                    Console.WriteLine($"Day {present}: PLAYER HARVESTED {parsnip.Name} EARLY, BROKE CROP!");
+                    parsnip.Harvest();
+                }
+                else if (ready)
+                {
+                    Console.WriteLine($"Day {present}: {parsnip.Name} status [{parsnip.DaysGrown}/{parsnip.DaysToHarvest}] READY TO HARVEST!");
+                }
+                else
+                {
+                    Console.WriteLine($"Day {present}: {parsnip.Name} status [{parsnip.DaysGrown}/{parsnip.DaysToHarvest}] NOT READY!");
+                }
             }
             else
             {
                 Console.WriteLine($"Day {present}: No crops planted.");
-            }
+            }            
+
             player1.Time();
         }
         Console.WriteLine($"Finished!");
     }
 }
-
-/*
-To do:
-Fix Parsnip status on day 6-10 because it should be 
-able to be ready to harvest untill the player harvests 
-it and switches back to no crops planted
-*/

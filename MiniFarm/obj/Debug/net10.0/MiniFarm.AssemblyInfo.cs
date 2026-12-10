@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MiniFarm")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2291d9c59e9a0c96067aeda820262df32f57aa73")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d37f9f91813b63f942ee10363b1d927f2a02cf59")]
 [assembly: System.Reflection.AssemblyProductAttribute("MiniFarm")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MiniFarm")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

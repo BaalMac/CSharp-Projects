@@ -8,6 +8,7 @@ public class Player
         PlantHarvested = plantHarvested;
     }
 
+    // Claude: Notes that time on player doesnt need to be here since we can use present date from the for loop to track time. but keep it here just in case player does need to track time.
     public void Time()
     {
         gametime++;

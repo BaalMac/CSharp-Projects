@@ -1,5 +1,3 @@
-using System.Net;
-
 public class Crop
 {
     public string Name { get; }
@@ -8,9 +6,10 @@ public class Crop
 
     public int PlantDate;
 
-    public static bool CropCheck = false;
+    /* public static makes it so that this bool can be read from ALL objects in this class. Answer is to delete it. And claude recommends to compute the functioni directly.
 
-    public bool Harvested = false;
+    public static bool CropCheck = false;
+    */
 
     public Crop(string name, int plantDate, int daysToHarvest)
     {
@@ -24,13 +23,13 @@ public class Crop
         if(DaysGrown < DaysToHarvest)
         {
             DaysGrown++;
-            if (DaysGrown == DaysToHarvest)
-            {
-                CropCheck = true;
-            }
         }
 
     }
+    public bool IsReady => DaysGrown >= DaysToHarvest;
+    /*
+    Claude recommends this version which i didnt know u can do that ngl lol
+    The bool argument should help fix 
 
     public bool IsReady()
     {
@@ -42,5 +41,13 @@ public class Crop
         {
             return false;
         }
+    }
+    */
+
+    //Add Harvest function and Harvested variable
+    public bool Harvested { get; private set;}
+    public void Harvest()
+    {
+        Harvested = true;
     }
 }
