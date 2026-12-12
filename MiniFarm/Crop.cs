@@ -18,12 +18,14 @@ public class Crop
         PlantDate = plantDate;
     }
 
+    //changed void Grow() to support IsWatered()
     public void Grow()
     {
-        if(DaysGrown < DaysToHarvest)
+        if(IsWatered && DaysGrown < DaysToHarvest)
         {
             DaysGrown++;
         }
+        IsWatered = false; // dries out whether or not it grew
 
     }
 
@@ -68,4 +70,12 @@ public class Crop
     {
         Harvested = true;
     }
+
+    public bool IsWatered { get; private set; }
+
+    public void Water()
+    {
+        IsWatered = true;
+    }
+
 }
