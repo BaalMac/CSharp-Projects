@@ -26,6 +26,24 @@ public class Crop
         }
 
     }
+
+    /* 
+    this => is different from a >=
+    Claude Notes:
+    IsReady is a property: true when the crop has grown long enough.
+    => means "calculated as"; the comparison already gives true/false
+
+    public bool IsReady => DaysGrown >= DaysToHarvest;
+
+    is equivalent to
+
+    public bool IsReady(){
+        if(DaysGrown >= DaysToHarvest){
+            return true;
+        }
+        return false;
+    }
+    */
     public bool IsReady => DaysGrown >= DaysToHarvest;
     /*
     Claude recommends this version which i didnt know u can do that ngl lol
