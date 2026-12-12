@@ -80,7 +80,13 @@ public class CropCalc
                 1.)what its doing first is Console.readline() to grab user input.
                 2.)int.TryParse tries to turn the user input into a whole number and output it as the int Quantity
                     - TryParse checks if turning the Console.ReadLine() into an int was sucessfull.
-                    - if user input is a string like "five", int.TryParse would fail and set the quantity to 0 rather than leaving it empty
+                    - if user input is a string like "five", int.TryParse would fail and will return a False.
+                        - and because it has that >out int quantity, the quantity would return a 0
+                3.) final if-statement would look like this:
+
+                    if (!False || quantity < 1)
+                
+                TLDR: if-statement checks if there are any bad inputs like text or numbers less than 1, and loops it back to the start.
                 */
                 if (!int.TryParse(Console.ReadLine(), out int quantity) || quantity < 1)
                 {
