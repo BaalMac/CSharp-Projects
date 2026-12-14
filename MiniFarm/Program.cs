@@ -39,7 +39,7 @@
                     Console.WriteLine($"Day {present}: PLAYER HARVESTED {parsnip.Name} EARLY, BROKE CROP!");
                     parsnip.Harvest();
                 }
-                else if (ready)
+                else if (ready)z
                 {
                     Console.WriteLine($"Day {present}: {parsnip.Name} status [{parsnip.DaysGrown}/{parsnip.DaysToHarvest}] READY TO HARVEST! Watered today? [{(wasWatered ? "YES" : "NO")}]");
                 }
